@@ -1,7 +1,7 @@
 {
   "layer": "top",
   "position": "top",
-  "height": 24,
+  "height": 30,
   "spacing": 0,
 
   "modules-left": ["hyprland/workspaces"],
@@ -21,10 +21,10 @@
 
   "network": {
     "format-wifi": "  {essid}",
-    "format-ethernet": "󰈀  {ipaddr}",
+    "format-ethernet": "󰈀  connected",
     "format-disconnected": "󰖪  off",
-    "tooltip-format-wifi": "{essid} ({signalStrength}%)\n{ipaddr}",
-    "tooltip-format-ethernet": "{ifname}\n{ipaddr}",
+    "tooltip-format-wifi": "{essid} ({signalStrength}%)",
+    "tooltip-format-ethernet": "{ifname}",
     "on-click": "nm-connection-editor"
   },
 
