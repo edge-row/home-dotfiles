@@ -1,0 +1,25 @@
+# Minimal dark theme to match i3/polybar
+[colors.primary]
+background = "#0a0a0a"
+foreground = "#c0c0c0"
+
+[colors.normal]
+black   = "#0a0a0a"
+red     = "#af5f5f"
+green   = "#5f875f"
+yellow  = "#d7af5f"
+blue    = "#5f87af"
+magenta = "#875f87"
+cyan    = "#5f8787"
+white   = "#c0c0c0"
+
+[colors.bright]
+black   = "#606060"
+red     = "#d75f5f"
+green   = "#87af87"
+yellow  = "#ffaf5f"
+blue    = "#87afd7"
+magenta = "#af87af"
+cyan    = "#87afaf"
+white   = "#e0e0e0"
+

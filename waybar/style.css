@@ -1,0 +1,92 @@
+/* Minimal dark theme - matches polybar */
+
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 10px;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: #0a0a0a;
+  color: #c0c0c0;
+}
+
+#workspaces button {
+  padding: 0 8px;
+  color: #606060;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+#workspaces button.active {
+  background-color: #5f875f;
+  color: #0a0a0a;
+}
+
+#workspaces button.urgent {
+  background-color: #af5f5f;
+}
+
+#workspaces button:hover {
+  background-color: #141414;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#pulseaudio,
+#network,
+#bluetooth,
+#tray {
+  padding: 0 8px;
+  color: #c0c0c0;
+}
+
+#network.disconnected {
+  color: #606060;
+}
+
+#bluetooth.disabled {
+  color: #606060;
+}
+
+#bluetooth.connected {
+  color: #5f875f;
+}
+
+#battery.warning {
+  color: #af5f5f;
+}
+
+#battery.critical {
+  background-color: #af5f5f;
+  color: #0a0a0a;
+}
+
+#battery.charging {
+  color: #5f875f;
+}
+
+#pulseaudio.muted {
+  color: #606060;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+  -gtk-icon-effect: highlight;
+}
+
+#custom-power {
+  padding: 0 12px;
+  color: #ffffff;
+}
+
+#custom-power:hover {
+  background-color: #af5f5f;
+  color: #0a0a0a;
+}

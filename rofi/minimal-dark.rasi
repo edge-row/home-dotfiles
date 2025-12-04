@@ -1,0 +1,115 @@
+/* Minimal Dark Theme - matches Hyprland/Waybar aesthetic */
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    
+    bg:         #0a0a0a;
+    bg-alt:     #141414;
+    fg:         #c0c0c0;
+    fg-dim:     #606060;
+    accent:     #5f875f;
+    urgent:     #af5f5f;
+    border:     #303030;
+    
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 500px;
+    padding: 0;
+    border: 2px solid;
+    border-color: @border;
+    border-radius: 0;
+    background-color: @bg;
+}
+
+mainbox {
+    padding: 0;
+    background-color: @bg;
+}
+
+inputbar {
+    padding: 12px;
+    spacing: 12px;
+    background-color: @bg;
+    border: 0 0 1px 0;
+    border-color: @border;
+    children: [prompt, entry];
+}
+
+prompt {
+    text-color: @accent;
+}
+
+entry {
+    placeholder: "search...";
+    placeholder-color: @fg-dim;
+}
+
+listview {
+    lines: 8;
+    columns: 1;
+    fixed-height: true;
+    padding: 4px 0;
+    background-color: @bg;
+}
+
+element {
+    padding: 10px 16px;
+    spacing: 12px;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: @bg;
+}
+
+element selected.normal {
+    background-color: @accent;
+    text-color: @bg;
+}
+
+element-icon {
+    size: 24px;
+    vertical-align: 0.5;
+}
+
+element-text {
+    vertical-align: 0.5;
+}
+
+element selected element-text,
+element selected element-icon {
+    text-color: @bg;
+}
+
+message {
+    padding: 12px;
+    border: 0 0 1px 0;
+    border-color: @border;
+    background-color: @bg-alt;
+}
+
+textbox {
+    text-color: @fg-dim;
+}
+
+/* Mode switcher (bottom tabs) */
+mode-switcher {
+    border: 1px 0 0 0;
+    border-color: @border;
+    background-color: @bg;
+}
+
+button {
+    padding: 8px;
+    text-color: @fg-dim;
+    background-color: @bg;
+}
+
+button selected {
+    text-color: @accent;
+    background-color: @bg-alt;
+}
+

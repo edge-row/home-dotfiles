@@ -1,0 +1,64 @@
+/* Power Menu Theme - minimal grid layout */
+
+@import "minimal-dark.rasi"
+
+window {
+    width: 1000px;
+    padding: 32px;
+}
+
+mainbox {
+    children: [message, listview];
+}
+
+inputbar {
+    enabled: false;
+}
+
+message {
+    padding: 0 0 20px 0;
+    border: 0;
+    background-color: transparent;
+}
+
+textbox {
+    horizontal-align: 0.5;
+    text-color: @fg;
+    font: "JetBrainsMono Nerd Font 14";
+    background-color: transparent;
+}
+
+listview {
+    lines: 2;
+    columns: 3;
+    spacing: 16px;
+    padding: 0;
+}
+
+element {
+    padding: 24px 16px;
+    border-radius: 0;
+    border: 1px solid;
+    border-color: @border;
+    orientation: vertical;
+}
+
+element-icon {
+    enabled: false;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    font: "JetBrainsMono Nerd Font 16";
+}
+
+element normal.normal {
+    background-color: @bg-alt;
+}
+
+element selected.normal {
+    background-color: @accent;
+    border-color: @accent;
+    text-color: @bg;
+}
