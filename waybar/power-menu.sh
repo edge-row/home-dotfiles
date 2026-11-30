@@ -7,7 +7,7 @@ selected=$(echo -e "$options" | rofi -dmenu -p "power" -theme power -mesg "$(dat
 
 case $selected in
     *lock*) hyprlock ;;
-    *logout*) hyprctl dispatch exit ;;
+    *logout*) hyprctl dispatch 'hl.dsp.exit()' ;;
     *suspend*) systemctl suspend ;;
     *hibernate*) systemctl hibernate ;;
     *reboot*) systemctl reboot ;;
