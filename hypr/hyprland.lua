@@ -57,7 +57,7 @@ hl.env("XCURSOR_SIZE", "24")
 hl.config({
     general = {
         gaps_in = 4,
-        gaps_out = 10,
+        gaps_out = { top = 5, right = 10, bottom = 10, left = 10 },
         border_size = 2,
         col = {
             active_border = accent,
