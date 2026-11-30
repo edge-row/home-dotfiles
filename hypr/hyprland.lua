@@ -57,7 +57,7 @@ hl.env("XCURSOR_SIZE", "24")
 hl.config({
     general = {
         gaps_in = 4,
-        gaps_out = 2,
+        gaps_out = 10,
         border_size = 2,
         col = {
             active_border = accent,
@@ -67,7 +67,7 @@ hl.config({
     },
 
     decoration = {
-        rounding = 0,
+        rounding = 4,
         shadow = { enabled = false },
         blur = { enabled = false },
     },

@@ -9,6 +9,18 @@
 window#waybar {
   background-color: #0a0a0a;
   color: #c0c0c0;
+  border: 2px solid #303030;
+  border-radius: 4px;
+}
+
+tooltip {
+  background-color: #0a0a0a;
+  border: 2px solid #303030;
+  border-radius: 4px;
+}
+
+tooltip label {
+  color: #c0c0c0;
 }
 
 #workspaces button {
@@ -16,7 +28,8 @@ window#waybar {
   color: #606060;
   background: transparent;
   border: none;
-  border-radius: 0;
+  border-radius: 2px;
+  box-shadow: none;
 }
 
 #workspaces button.active {
@@ -83,6 +96,7 @@ window#waybar {
 
 #custom-power {
   padding: 0 12px;
+  border-radius: 2px;
   color: #ffffff;
 }
 
